@@ -1,23 +1,13 @@
-# Bubble
+# Aether 実装試作
 
-> A Unknown project by gentaron
+## 対象
 
-## Overview
+Python とフロントエンドを含む研究用の試作です。主な実装は project_aether/ にあります。暗号処理の実装は実験資料として扱い、実運用で求められる外部評価や規格適合の有無は別途確認してください。
 
-This is a Unknown project. Please see the source code for details.
+## 構成
 
-## Tech Stack
+[実装資料](project_aether/README.md) に構成と手順を収録しています。
 
-- Language: Unknown
-- Architecture: flat
+## ライセンス
 
-## Getting Started
-
-```bash
-git clone https://github.com/gentaron/Bubble.git
-cd Bubble
-```
-
-## License
-
-MIT
+[MIT ライセンス](LICENSE)を参照してください。
